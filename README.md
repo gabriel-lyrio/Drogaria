@@ -34,3 +34,6 @@ Swagger – referência para estrutura das variáveis das APIs.
 
 Links de imagem (Path) – para carregar imagens externas.
 Feito por: Gabriel Teodoro Lyrio
+
+Link do swagger:
+https://atividade-login-03-11.onrender.com/aula/swagger-ui/index.html#/usuario-controller/salvar
